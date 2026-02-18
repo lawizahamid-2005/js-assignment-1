@@ -1,0 +1,106 @@
+.summer{
+    height: 100vh;
+    width: 100vw;
+    background-image: url("https://media.baamboozle.com/uploads/images/719870/1653219991_3920330.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+}
+
+
+ .summer .card-body h5{
+    color: lightcoral;
+}
+
+.summer .btn {
+    background-color: lightcoral;
+    
+}
+ /* snowy card styling */
+
+.snowy{
+     height: 100vh;
+    width: 100vw;
+    background-image: url("https://i.pinimg.com/originals/ba/5b/61/ba5b613b625e1013284f588943cd6e15.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+}
+
+.snowy .card-body h5 , .Thunderstorm .card-body h5 {
+    color: rgb(103, 137, 158);
+}
+
+.snowy .btn {
+    background-color:rgb(103, 137, 158);
+    
+}
+
+/* Thunderstorm card styling */
+.Thunderstorm{
+  height: 100vh;
+    width: 100vw;
+    background-image: url("https://i.pinimg.com/originals/24/30/65/2430653884f22ca2471f17f0834d448a.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+  
+}
+
+
+/* cloudy card syling  */
+
+.cloudy{
+  height: 100vh;
+    width: 100vw;
+    background-image: url("https://i.makeagif.com/media/8-26-2023/cjaI99.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+  
+}
+
+
+.cloudy .card-body h5 , .Thunderstorm .card-body h5 {
+    color:#708090;
+}
+
+.cloudy .btn , .Thunderstorm .btn {
+    background-color: #708090;
+}
+
+/* windy card styling */
+
+.windy{
+  height: 100vh;
+    width: 100vw;
+    background-image: url("https://media.tenor.com/1Ig-xOGTAJcAAAAM/falling-leaves-changing-leaves.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+  
+}
+
+.windy .card-body h5{
+color:rgb(255, 145, 0)
+}
+.windy .btn{
+    background-color:rgb(255, 145, 0);
+}
+
+/* rainy card styling */
+
+.rainy{
+  height: 100vh;
+    width: 100vw;
+    background-image: url("https://www.gifcen.com/wp-content/uploads/2023/08/rain-gif-9.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+  
+}
+
+
+
+
+p{
+    color: gray;
+}
